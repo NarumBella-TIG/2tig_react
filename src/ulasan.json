@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Budi Santoso",
+    "review": "Makanan enak banget! Pelayanan sangat cepat dan ramah.",
+    "avatar": "https://api.dicebear.com/8.x/adventurer/svg?seed=Budi"
+  },
+  {
+    "id": 2,
+    "name": "Siti Aminah",
+    "review": "Tempatnya sangat nyaman untuk makan siang bersama keluarga.",
+    "avatar": "https://api.dicebear.com/8.x/adventurer/svg?seed=Siti"
+  },
+  {
+    "id": 3,
+    "name": "Ahmad Fauzi",
+    "review": "Harga sangat terjangkau dengan porsi yang cukup besar. Mantap!",
+    "avatar": "https://api.dicebear.com/8.x/adventurer/svg?seed=Ahmad"
+  },
+  {
+    "id": 4,
+    "name": "Dewi Lestari",
+    "review": "Pilihan menu sangat variatif. Pasti akan kembali lagi ke sini.",
+    "avatar": "https://api.dicebear.com/8.x/adventurer/svg?seed=Dewi"
+  },
+  {
+    "id": 5,
+    "name": "Eko Prasetyo",
+    "review": "Suasana restoran bersih dan estetik. Sangat recommended.",
+    "avatar": "https://api.dicebear.com/8.x/adventurer/svg?seed=Eko"
+  }
+]

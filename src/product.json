@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Avocado Salad",
+    "restaurant": "Green Bowl",
+    "price": "$12.99",
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c"
+  },
+  {
+    "id": 2,
+    "name": "Chicken Burger",
+    "restaurant": "Burger House",
+    "price": "$15.99",
+    "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd"
+  },
+  {
+    "id": 3,
+    "name": "Italian Pizza",
+    "restaurant": "Pizza Corner",
+    "price": "$18.99",
+    "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591"
+  },
+  {
+    "id": 4,
+    "name": "Sushi Platter",
+    "restaurant": "Tokyo Kitchen",
+    "price": "$22.50",
+    "image": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c"
+  }
+]
